@@ -1,0 +1,94 @@
+{
+    "error_string": "Success.",
+    "layer_height": 0.20000000298023224,
+    "peak_rss_mb": 181.80078125,
+    "plate_index": 0,
+    "return_code": 0,
+    "sliced_plates": [
+        {
+            "feature_type_times": {
+                "Bottom surface": 10.845085144042969,
+                "Bridge": 57.2501335144043,
+                "Custom": 402.907470703125,
+                "Flush": 26.0,
+                "Gap infill": 124.98494720458984,
+                "Inner wall": 358.986572265625,
+                "Internal solid infill": 103.27206420898438,
+                "Outer wall": 246.11569213867188,
+                "Overhang wall": 17.52554702758789,
+                "Sparse infill": 118.97620391845703,
+                "Top surface": 24.8904972076416,
+                "Travel": 389.20794677734375,
+                "Undefined": 382.3419494628906
+            },
+            "filament_change_times": 0,
+            "filaments": [
+                {
+                    "filament_id": "GFA00",
+                    "id": 1,
+                    "main_used_g": 8.26951789855957,
+                    "total_used_g": 8.26951789855957
+                }
+            ],
+            "id": 1,
+            "layer_filament_change": 0,
+            "main_predication": 1426.001708984375,
+            "obj_cached_cnt": 0,
+            "objects": [
+                {
+                    "bbox": {
+                        "depth": 34.97868347167969,
+                        "height": 22.0,
+                        "width": 34.999996185302734,
+                        "x": 110.49999237060547,
+                        "y": 110.51065826416016,
+                        "z": 0.0
+                    },
+                    "id": 5,
+                    "name": "hylsa.stl",
+                    "triangle_count": 2954
+                }
+            ],
+            "times": {
+                "conflict_check_time": 0,
+                "detect_overhangs_time": 4,
+                "export_gcode_time": 403,
+                "flush_plan_time": 0,
+                "generate_support_material_time": 32,
+                "infill_generate_time": 32,
+                "infill_time": 91,
+                "ironing_time": 0,
+                "make_perimeters_time": 117,
+                "multifilament_segment_2d_time": 0,
+                "other_slice_time": 1,
+                "prepare_infill_time": 59,
+                "region_split_time": 0,
+                "skirt_brim_time": 0,
+                "slice_layers_time": 26,
+                "sliced_time": 664,
+                "sliced_time_with_cache": 403,
+                "support_detect_time": 0,
+                "support_interface_time": 0,
+                "support_normal_generate_time": 0,
+                "support_toolpath_time": 0,
+                "support_tree_generate_time": 0,
+                "toolpath_time": 13,
+                "wall_time": 91,
+                "wipe_tower_time": 2
+            },
+            "total_predication": 1874.043212890625,
+            "triangle_count": 2954,
+            "warning_message": "It seems object hylsa.stl has floating cantilever. Please re-orient the object or enable support generation."
+        }
+    ],
+    "sparse_infill_density": 15.0,
+    "times": {
+        "export_3mf_time": 114,
+        "export_slicedata_time": 0,
+        "export_time": 114,
+        "import_time": 6,
+        "load_slicedata_time": 0,
+        "prepare_time": 10
+    },
+    "wall_loops": 3
+}

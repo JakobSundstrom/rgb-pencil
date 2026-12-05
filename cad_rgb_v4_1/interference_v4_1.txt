@@ -1,0 +1,5 @@
+kropp_a x spets: 0.029 mm3
+kropp_b x ref_skruv_insert: 10.141 mm3
+sudd x ref_encoder: 0.016 mm3
+SPEL ref_ptc: mot utskriven del 1.35 mm (hylsa z452.6, min 1.0) · mot andra ref 2.70 mm (ref_tvs z452.6, min 0.3) OK
+SPEL ref_tvs: mot utskriven del 0.95 mm (kropp_b z444.6, min 0.5) · mot andra ref 0.66 mm (ref_esp32c3 z445.6, min 0.3) OK

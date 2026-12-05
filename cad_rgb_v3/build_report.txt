@@ -1,0 +1,96 @@
+Lysande blyertspenna RGB v3 — build report
+CABLE_D=4.0
+TIP_CLEAR=0.25
+TIP_INNER=4.25
+L_SNAP=25.0
+SNAP_AF_MALE=17.0
+SNAP_AF_FEMALE=17.2
+POCKET_X=20.0
+POCKET_Y=27.0
+POCKET_CH=1.5
+ENC_OFFSET_X=0.0
+ENC_OFFSET_Y=0.0
+BUSH_L=7.0
+SHAFT_L=20.0
+BOSS_X=19.6
+BOSS_Y=26.6
+ESP_SLOT_X0=-7.5
+ESP_SLOT_X1=-1.0
+ESP_SLOT_W=18.8
+CAP_POCKET_D=7.0
+HOLE_D=6.0
+FLAT_R=1.5
+HOLE_EXTRA=2.0
+SHIM_NOM=2.0
+INSERT_HOLE_D=3.3
+INSERT_DEPTH=6.5
+SCREW_LEN=20.0
+SCREW_R=13.8
+SCREW_HEAD_D=4.8
+COLLAR_OR=15.9
+COLLAR_IR=14.4
+LIP_IR=16.4
+BUSH_HOLE_D=7.2
+REFL_OD=30.0
+REFL_HOLE=5.4
+D4001_X=4.6
+D4001_Y=6.8
+D5819_Y=-6.0
+D5819_Z=448.6
+Z_LIP=472.0
+Z_E_SH=473.0
+Z_E0=471.0
+Z_HOLE_END=488.2
+Z_HUB0=474.8
+Z_RING0=468.2
+Z_BULK0=466.2
+Z_PCB0=458.09999999999997
+Z_SHAFT_TIP=486.2
+
+# Minsta gods (assert: alla >= min, annars stoppar bygget)
+WALL Hylsa: ficka -> OD (z 450,2–466,2): 1.55 mm (min 1.20) OK
+WALL Hylsa: fickans mynningsfas 0,2 -> OD (z 450,0–450,2): 1.27 mm (min 1.00) OK
+WALL Hylsa: ficka -> skruvhål Ø2.9 x=-13.8: 2.35 mm (min 1.20) OK
+WALL Hylsa: ficka -> försänkning Ø4.8 x=-13.8 (z 465.5–466.2): 1.40 mm (min 1.20) OK
+WALL Hylsa: ficka -> skruvhål Ø2.9 x=+13.8: 2.35 mm (min 1.20) OK
+WALL Hylsa: ficka -> försänkning Ø4.8 x=+13.8 (z 465.5–466.2): 1.40 mm (min 1.20) OK
+WALL Hylsa: försänkning -> OD: 1.30 mm (min 1.20) OK
+WALL Hylsa: ringkanal -> OD: 1.81 mm (min 1.20) OK
+WALL Hylsa: ringurtag -> OD: 2.30 mm (min 1.20) OK
+WALL Hylsa: ljusläpp (ej bärande, godkänd 1,1): 1.10 mm (min 1.00) OK
+WALL Sudd: krage: 1.50 mm (min 1.20) OK
+WALL Sudd: krage -> läpp, radiellt spel: 0.50 mm (min 0.50) OK
+WALL Sudd: vägg: 1.60 mm (min 1.20) OK
+WALL Kropp B: insats x=-13.8 -> hexsida: 1.40 mm (min 1.20) OK
+WALL Kropp B: insats x=-13.8 -> toppfacket: 3.55 mm (min 1.20) OK
+WALL Kropp B: insats x=-13.8 -> ESP-spår: 4.65 mm (min 1.20) OK
+WALL Kropp B: insats x=+13.8 -> hexsida: 1.40 mm (min 1.20) OK
+WALL Kropp B: insats x=+13.8 -> toppfacket: 3.55 mm (min 1.20) OK
+WALL Kropp B: insats x=+13.8 -> ESP-spår: 13.15 mm (min 1.20) OK
+WALL Kropp B: ESP-spår -> hexsida: 3.80 mm (min 1.20) OK
+WALL Kropp B: kondensatorficka -> hexsida: 4.89 mm (min 1.20) OK
+WALL Kropp B: 1N4001-ficka -> hexsida: 5.42 mm (min 1.20) OK
+WALL Kropp B: toppfack -> hexsida: 2.25 mm (min 1.20) OK
+WALL Kropp B: kondensatorficka -> ESP-spår: 1.90 mm (min 1.20) OK
+WALL Kropp B: 1N4001-ficka -> ESP-spår: 3.40 mm (min 1.20) OK
+WALL Kropp B: 1N4001-ficka -> kondensatorficka: 6.70 mm (min 1.20) OK
+WALL Kropp B: 1N4001-ficka -> Ø9-kanal: 1.51 mm (min 1.20) OK
+WALL Kropp B: buntbandsficka -> hexsida: 9.00 mm (min 1.20) OK
+WALL Kropp A/B: hexhål 17,2 -> hexsida: 6.40 mm (min 1.20) OK
+WALL Koppling: Ø9-kanal (droppform) -> hexsida: 3.30 mm (min 1.20) OK
+
+PRINT spets 34.60 x 29.97 x 89.40 vol=27668.2
+PRINT kropp_a 34.64 x 30.00 x 195.00 vol=126884.0
+PRINT koppling 19.63 x 49.40 x 17.00 vol=9037.0
+PRINT kropp_b 34.64 x 30.00 x 197.00 vol=129261.0
+PRINT hylsa 35.00 x 34.98 x 22.00 vol=8785.5
+PRINT sudd 35.00 x 34.98 x 29.00 vol=8414.6
+PRINT reflektor 30.00 x 29.98 x 1.00 vol=307.1
+ASM spets z=0.00..89.40 vol=27668.2
+ASM kropp_a z=60.00..255.00 vol=126884.0
+ASM koppling z=230.30..279.70 vol=9037.0
+ASM kropp_b z=255.00..452.00 vol=129261.0
+ASM hylsa z=450.00..472.00 vol=8785.5
+ASM sudd z=471.00..500.00 vol=8414.6
+ASM reflektor z=469.80..470.80 vol=307.1
+INTERFERENCE kropp_b x ref_skruv_insert = 10.148 mm3

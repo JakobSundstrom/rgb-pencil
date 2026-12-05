@@ -1,0 +1,20 @@
+Filamentåtgång v4. Egen slice med Bambu Studio CLI: P2S, 0,4 mm munstycke, 0,2 mm lager, gyroid, inga stöd.
+Slicat med PLA-profil (1,24 g/cm³). PETG (1,27 g/cm³) blir ca 2,4 % tyngre.
+Loggar och 3mf: ../filament_slice_v4/ (slice_log.txt)
+
+Del          g/penna (PLA)   material v4          g/penna i v4-material
+hylsa              8,48      PETG svart            8,7
+koppling           7,12      PETG gul              7,3
+kropp_a           58,77      PETG gul             60,2
+kropp_b           60,90      PETG gul (S-B1)      62,4
+reflektor          0,38      vit                   0,4
+spets             18,18      PLA svart            18,2
+sudd (100 %)       9,96      PETG vit transp.     10,2
+Summa            163,79                          ca 167
+
+6 pennor:
+  gul PETG          6 × 126,8 × 1,024 ≈ 779 g → 2 rullar (provtryck och brim inräknade)
+  svart PLA (spets) 6 × 18,2 ≈ 109 g
+  svart PETG (hylsa) 6 × 8,7 ≈ 52 g
+  vit transp. PETG  6 × 10,2 + reflektorer ≈ 64 g
+  Totalt ca 1,0 kg. Stöd: 0 g på alla delar.

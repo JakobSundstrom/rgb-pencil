@@ -1,0 +1,6 @@
+Filamentslice v3 (2026-11-25): Bambu Studio CLI, profiler filament_slice/profiles
+(machine_p2s_04, process_020_pla_gyroid[_brim|_support], sudd_100, filament_pla_124). Orientering som stl/.
+spets 18.21 g · kropp_a 58.77 g · koppling 7.12 g · kropp_b 60.77 g · hylsa 8.27 g · sudd_100 9.78 g · reflektor 0.36 g
+Summa 163.28 g/penna, 979.7 g för 6 (gult 126.66 g/penna = 760 g för 6).
+Med stödprofilen: kropp_a 58.64 g, koppling 7.12 g, kropp_b 60.65 g – inga stödlinjer genereras.
+Skript och gcode: filament_slice_v3/

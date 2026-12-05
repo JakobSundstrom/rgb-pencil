@@ -1,0 +1,42 @@
+=== slicing spets ===
+  xvfb-run -a (intern sökväg) --datadir filament_slice_v4/datadir/spets --load-settings filament_slice/profiles/machine_p2s_04.json;filament_slice/profiles/process_020_pla_gyroid_brim.json --load-filaments filament_slice/profiles/filament_pla_124.json --orient 0 --arrange 1 --ensure-on-bed --slice 0 --outputdir filament_slice_v4/gcode/spets --export-3mf spets.3mf --debug 2 cad_rgb_v4/stl/spets.stl
+  exit=0 elapsed=2.4s log=filament_slice_v4/logs/spets.log
+    plate_1.gcode  8760545
+    result.json  3325
+    spets.3mf  2169440
+=== slicing kropp_a ===
+  xvfb-run -a (intern sökväg) --datadir filament_slice_v4/datadir/kropp_a --load-settings filament_slice/profiles/machine_p2s_04.json;filament_slice/profiles/process_020_pla_gyroid_brim.json --load-filaments filament_slice/profiles/filament_pla_124.json --orient 0 --arrange 1 --ensure-on-bed --slice 0 --outputdir filament_slice_v4/gcode/kropp_a --export-3mf kropp_a.3mf --debug 2 cad_rgb_v4/stl/kropp_a.stl
+  exit=0 elapsed=3.7s log=filament_slice_v4/logs/kropp_a.log
+    kropp_a.3mf  3383162
+    plate_1.gcode  16404064
+    result.json  3356
+=== slicing koppling ===
+  xvfb-run -a (intern sökväg) --datadir filament_slice_v4/datadir/koppling --load-settings filament_slice/profiles/machine_p2s_04.json;filament_slice/profiles/process_020_pla_gyroid.json --load-filaments filament_slice/profiles/filament_pla_124.json --orient 0 --arrange 1 --ensure-on-bed --slice 0 --outputdir filament_slice_v4/gcode/koppling --export-3mf koppling.3mf --debug 2 cad_rgb_v4/stl/koppling.stl
+  exit=0 elapsed=0.4s log=filament_slice_v4/logs/koppling.log
+    koppling.3mf  175222
+    plate_1.gcode  806571
+    result.json  3258
+=== slicing kropp_b ===
+  xvfb-run -a (intern sökväg) --datadir filament_slice_v4/datadir/kropp_b --load-settings filament_slice/profiles/machine_p2s_04.json;filament_slice/profiles/process_020_pla_gyroid_brim.json --load-filaments filament_slice/profiles/filament_pla_124.json --orient 0 --arrange 1 --ensure-on-bed --slice 0 --outputdir filament_slice_v4/gcode/kropp_b --export-3mf kropp_b.3mf --debug 2 cad_rgb_v4/stl/kropp_b.stl
+  exit=0 elapsed=3.4s log=filament_slice_v4/logs/kropp_b.log
+    kropp_b.3mf  3340695
+    plate_1.gcode  16703844
+    result.json  3332
+=== slicing hylsa ===
+  xvfb-run -a (intern sökväg) --datadir filament_slice_v4/datadir/hylsa --load-settings filament_slice/profiles/machine_p2s_04.json;filament_slice/profiles/process_020_pla_gyroid.json --load-filaments filament_slice/profiles/filament_pla_124.json --orient 0 --arrange 1 --ensure-on-bed --slice 0 --outputdir filament_slice_v4/gcode/hylsa --export-3mf hylsa.3mf --debug 2 cad_rgb_v4/stl/hylsa.stl
+  exit=0 elapsed=1.1s log=filament_slice_v4/logs/hylsa.log
+    hylsa.3mf  575318
+    plate_1.gcode  3127218
+    result.json  3315
+=== slicing sudd_100 ===
+  xvfb-run -a (intern sökväg) --datadir filament_slice_v4/datadir/sudd_100 --load-settings filament_slice/profiles/machine_p2s_04.json;filament_slice/profiles/process_020_pla_sudd_100.json --load-filaments filament_slice/profiles/filament_pla_124.json --orient 0 --arrange 1 --ensure-on-bed --slice 0 --outputdir filament_slice_v4/gcode/sudd_100 --export-3mf sudd_100.3mf --debug 2 cad_rgb_v4/stl/sudd.stl
+  exit=0 elapsed=1.0s log=filament_slice_v4/logs/sudd_100.log
+    plate_1.gcode  3206830
+    result.json  3228
+    sudd_100.3mf  567542
+=== slicing reflektor ===
+  xvfb-run -a (intern sökväg) --datadir filament_slice_v4/datadir/reflektor --load-settings filament_slice/profiles/machine_p2s_04.json;filament_slice/profiles/process_020_pla_gyroid.json --load-filaments filament_slice/profiles/filament_pla_124.json --orient 0 --arrange 1 --ensure-on-bed --slice 0 --outputdir filament_slice_v4/gcode/reflektor --export-3mf reflektor.3mf --debug 2 cad_rgb_v4/stl/reflektor.stl
+  exit=0 elapsed=0.2s log=filament_slice_v4/logs/reflektor.log
+    plate_1.gcode  203698
+    reflektor.3mf  74913
+    result.json  3175

@@ -1,0 +1,11 @@
+=== Print STLs ===
+spets    watertight=True bbox 34.60 x 29.97 x 89.40 zmin=0.000 vol=27639 bed=123 mm2 fit256=True
+kropp_a  watertight=True bbox 34.64 x 30.00 x 195.00 zmin=0.000 vol=126492 bed=461 mm2 fit256=True
+koppling watertight=True bbox 19.63 x 49.40 x 17.00 zmin=0.000 vol=9039 bed=470 mm2 fit256=True
+kropp_b  watertight=True bbox 34.64 x 30.00 x 197.00 zmin=0.000 vol=129064 bed=461 mm2 fit256=True
+hylsa    watertight=True bbox 35.00 x 34.98 x 22.00 zmin=0.000 vol=9567 bed=395 mm2 fit256=True
+sudd     watertight=True bbox 35.00 x 34.98 x 29.00 zmin=0.000 vol=8550 bed=804 mm2 fit256=True
+reflektor watertight=True bbox 29.99 x 29.99 x 1.00 zmin=0.000 vol=327 bed=360 mm2 fit256=True
+kropp_b_modifierare_inserts watertight=True bbox 34.00 x 8.00 x 9.00 zmin=186.500 vol=904 bed=100 mm2 fit256=True
+assembled length 500.00 mm
+previews written

@@ -1,0 +1,3 @@
+kropp_a x spets: 0.029 mm3
+kropp_b x ref_skruv_insert: 10.141 mm3
+sudd x ref_encoder: 0.016 mm3
